@@ -1,0 +1,42 @@
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;          /* Coloca los elementos en línea */
+}
+
+.menu li {
+  padding: 15px 20px;
+}
+.menu a {
+  border:  double 2px yellow;
+  background-color:yellowgreen;
+  color: rgb(1, 2, 70);
+  text-decoration:none ;
+  font-family: Arial, sans-serif;
+  box-shadow: 5px 2px 3px orange;
+}
+
+.menu a:hover {
+  color: greenyellow;
+  background-color: #555;
+  padding: 15px 20px;
+}
+ @media screen and (min-width: 768px) {
+            .menu {
+                display: flex;
+                justify-content: space-between; 
+                align-items: center;
+            }
+
+            ul{
+               
+                flex-direction: row;
+                display: flex; 
+            }
+
+           li {
+                padding: 10px 15px;
+                border-bottom: none; 
+            }
+        }

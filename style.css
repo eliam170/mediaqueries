@@ -1,0 +1,107 @@
+  body {
+            background-color: #bbdefb;
+            color: #000;
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+            transition: background-color 0.5s ease;
+        }
+
+        .arboles {
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+         h1 {
+            font-size: 1.5rem;
+        }
+
+        p {
+            font-size: 1rem;
+        }
+
+       
+        @media (min-width: 600px) {
+            body {
+                background-color: #c8e6c9; 
+            }
+            h1 {
+                font-size: 2rem;
+            }
+        }
+
+       
+          @media (min-width: 1024px) {
+            body {
+                background-color: #ffecb2; 
+            }
+            h1 {
+                font-size: 2.5rem;
+              } }
+        .item {
+            background-color: #00bcd4;
+            margin: 10px 0; 
+            padding: 15px;
+            color: white;
+            border-radius: 5px;
+        }
+        
+        .estado-actual::before {
+            content: "Móvil (hasta 767px): Disposición vertical";
+        }
+
+
+      
+        @media (min-width: 768px) {
+            body {
+                background-color: #e8f5e9; 
+            }
+            .contenedor-principal {
+                background-color: #a5d6a7; 
+           
+                display: flex;
+                justify-content: space-around;
+            }
+            .item {
+              
+                margin: 0 5px; 
+                flex: 1;
+            }}
+        .estado-actual::before {
+                content: "Tableta (768px - 991px): Disposición horizontal";
+            }
+        
+
+        @media (min-width: 992px) {
+            body {
+                background-color: #fffde7; 
+            }
+            .contenedor-principal {
+                background-color: #ffecb3;
+                max-width: 960px; 
+                margin: auto; 
+            }
+             .estado-actual::before {
+                content: "Portátil (992px - 1199px): Disposición horizontal centrada";
+            }
+        }
+
+        
+        @media (min-width: 1200px) {
+            body {
+                background-color: #e3f2fd; 
+            }}
+        .contenedor-principal {
+                background-color: #90caf9; 
+                max-width: 1140px;
+            }
+            .estado-actual::before {
+                content: "Escritorio (1200px+): Disposición horizontal grande";
+                color: darkblue;
+            }
+        
